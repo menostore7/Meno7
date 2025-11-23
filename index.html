@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>MENO1</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MENO STORE</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>🔥 MENO STORE 🔥</h1>
+
+<div id="mainContent" class="user-home">
+
+  <h2>أهلاً بك في MENO STORE 👋</h2>
+
+  
+
+  <div class="search-container">
+
+    <input type="text" id="searchItemInput" placeholder="ابحث بكود الخدمة (ID)">
+
+    <button id="searchItemButton" onclick="searchItemByID()">🔍 بحث</button>
+
+    <button id="clearSearchButton" onclick="clearSearch()">❌ إلغاء البحث</button>
+
+  </div>
+
+  <div id="itemSearchResult" class="section">
+
+    </div>
+
+  
+
+  <div id="userCategories" class="section"></div>
+
+  <div id="userSubCategories" class="section"></div>
+
+  <div id="userItems" class="section"></div>
+
+    <hr style="border-color: rgba(255, 215, 0, 0.3); margin: 20px 0;">
+
+    
+
+    <div class="social-buttons">
+
+        <h3>للتواصل والدعم:</h3>
+
+        <button class="whatsapp-btn" onclick="goToWhatsAppGeneral()">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" style="width: 20px; vertical-align: middle;"> واتساب
+
+        </button>
+
+        <button class="telegram-btn" onclick="goToTelegram()">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" style="width: 20px; vertical-align: middle;"> تليجرام
+
+        </button>
+
+    </div>
+
+</div>
+
+<div id="customModal">
+
+    <div id="modalContent">
+
+        <h3 style="color: gold;">خطوة هامة قبل الدفع</h3>
+
+        <p id="modalMessage" style="color: white; font-size: 16px; margin-bottom: 10px;"></p>
+
+        
+
+        <p style="color: #ffdd55; font-size: 20px; font-weight: bold; margin-bottom: 15px;">كود الخدمة (ID): <span id="modalItemId"></span></p>
+
+        
+
+        <button id="copyBtn" class="buy-now-btn" style="background-color: gold; color: black; font-weight: bold;">
+
+            اضغط للنسخ كود الخدمة السري 📋
+
+        </button>
+
+        
+
+        <button id="redirectBtn" disabled class="buy-now-btn">
+
+            تحويلي إلى صفحة الدفع ➡️
+
+        </button>
+
+        <button onclick="hideModal()" style="background-color: #666; color: white;">
+
+            إلغاء ❌
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

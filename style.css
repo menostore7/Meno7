@@ -1,0 +1,461 @@
+/*
+
+** الملف: style.css
+
+** يحتوي على جميع تنسيقات CSS لصفحة المتجر
+
+*/
+
+body {
+
+    font-family: "Cairo", sans-serif;
+
+    background: linear-gradient(135deg, #000, #b8860b);
+
+    color: white;
+
+    text-align: center;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+h1 {
+
+    margin: 20px 0;
+
+    color: gold;
+
+    text-shadow: 0 0 15px gold;
+
+    animation: neon-glow 1.5s ease-in-out infinite alternate, 
+
+               floating-text 4s ease-in-out infinite alternate;
+
+}
+
+@keyframes neon-glow {
+
+    from {
+
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #ffd700, 0 0 20px #ffd700, 0 0 25px #ffd700, 0 0 30px #ff00de, 0 0 35px #ff00de;
+
+        color: gold;
+
+    }
+
+    to {
+
+        text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ffa500, 0 0 40px #ffa500, 0 0 50px #ffa500, 0 0 60px #ff00de, 0 0 70px #ff00de;
+
+        color: #ffdd55;
+
+    }
+
+}
+
+@keyframes floating-text {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-10px);
+
+    }
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+input, select {
+
+    width: 80%;
+
+    padding: 10px;
+
+    margin: 8px 0;
+
+    border-radius: 10px;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 16px;
+
+}
+
+/* تعديل تخطيط البحث ليشمل الزر الجديد */
+
+.search-container {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+#searchItemInput {
+
+    width: 90%; 
+
+    order: 1; 
+
+    margin: 8px 0;
+
+}
+
+#searchItemButton {
+
+    width: 45%;
+
+    padding: 10px 0;
+
+    margin: 5px;
+
+    order: 2; 
+
+}
+
+#clearSearchButton { 
+
+    width: 45%;
+
+    padding: 10px 0;
+
+    margin: 5px;
+
+    order: 3; 
+
+    background-color: #666;
+
+    color: white;
+
+}
+
+#clearSearchButton:hover {
+
+    background-color: #777;
+
+}
+
+button {
+
+    background: gold;
+
+    color: black;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 10px 20px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    margin: 10px;
+
+    transition: background 0.3s, opacity 0.3s;
+
+}
+
+button:hover:not(:disabled) {
+
+    background: #ffdd55;
+
+}
+
+.user-home {
+
+    max-width: 90%;
+
+    margin: 20px auto;
+
+    border: 2px solid gold;
+
+    border-radius: 15px;
+
+    padding: 15px;
+
+    background: rgba(0,0,0,0.7);
+
+}
+
+.section {
+
+    margin: 15px 0;
+
+    padding: 10px;
+
+    border: 1px solid gold;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+}
+
+#itemSearchResult {
+
+    border: 2px dashed #00bcd4;
+
+    padding: 15px;
+
+    margin-top: 15px;
+
+    background: rgba(0, 188, 212, 0.1);
+
+    min-height: 50px;
+
+}
+
+.card {
+
+    display: inline-block;
+
+    width: 160px;
+
+    background: rgba(255, 215, 0, 0.1);
+
+    border: 1px solid gold;
+
+    border-radius: 15px;
+
+    margin: 10px;
+
+    padding: 10px;
+
+    box-shadow: 0 0 10px gold;
+
+    word-wrap: break-word;
+
+    position: relative; 
+
+}
+
+.card img {
+
+    width: 100%;
+
+    height: 100px;
+
+    border-radius: 10px;
+
+    object-fit: cover;
+
+}
+
+.card h3 {
+
+    margin: 5px 0;
+
+}
+
+/* تنسيق خاص للملاحظة للسلع المخفضة */
+
+.discount-note {
+
+    position: absolute;
+
+    top: -10px;
+
+    right: -10px;
+
+    background-color: red;
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    padding: 5px 8px;
+
+    border-radius: 5px;
+
+    transform: rotate(5deg);
+
+    z-index: 10;
+
+}
+
+/* تنسيق خاص للملاحظة العامة */
+
+.qty-note {
+
+    font-size: 11px;
+
+    color: #7FFF00; 
+
+    margin-top: 5px;
+
+    display: block;
+
+    font-weight: bold;
+
+}
+
+/* تنسيق ملاحظات البرمجة */
+
+.tech-note {
+
+    font-size: 10px;
+
+    color: #00FFFF; 
+
+    margin-top: 5px;
+
+    display: block;
+
+}
+
+.social-buttons button {
+
+    width: 45%;
+
+    padding: 12px;
+
+    font-size: 18px;
+
+    margin: 5px;
+
+}
+
+.whatsapp-btn {
+
+    background-color: #25D366;
+
+    color: white;
+
+}
+
+.whatsapp-btn:hover {
+
+    background-color: #128C7E;
+
+}
+
+.telegram-btn {
+
+    background-color: #0088CC;
+
+    color: white;
+
+}
+
+.telegram-btn:hover {
+
+    background-color: #006AA7;
+
+}
+
+.buy-now-btn {
+
+    background-color: #FF4500; 
+
+    color: white;
+
+}
+
+.buy-now-btn:hover:not(:disabled) {
+
+    background-color: #e63900;
+
+}
+
+/* --- تنسيقات النافذة المنبثقة المخصصة --- */
+
+#customModal {
+
+    display: none; 
+
+    position: fixed; 
+
+    top: 0; 
+
+    left: 0; 
+
+    width: 100%; 
+
+    height: 100%; 
+
+    background: rgba(0, 0, 0, 0.9); 
+
+    z-index: 1000;
+
+}
+
+#modalContent {
+
+    background: linear-gradient(145deg, #222, #444); 
+
+    border: 2px solid gold;
+
+    border-radius: 15px;
+
+    width: 90%;
+
+    max-width: 400px;
+
+    padding: 25px;
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    box-shadow: 0 0 20px gold;
+
+}
+
+/* تفعيل زر التحويل بعد النسخ */
+
+#redirectBtn:disabled {
+
+    opacity: 0.5;
+
+    cursor: not-allowed;
+
+    background-color: #FF4500 !important; 
+
+    color: white;
+
+}
+
+#redirectBtn:enabled {
+
+     background-color: gold !important; 
+
+     color: black;
+
+     opacity: 1;
+
+     font-weight: bold;
+
+}
